@@ -34,5 +34,5 @@ It validates and mutates k8s api calls.
 ### Deployment: networking-certmanager
 The certmanager reconciles cluster ingress into cert manager objects.
 
-Deployment: networking-istio
+### Deployment: networking-istio
 This reconciles cluster ingress into a virtual service. 
